@@ -30,7 +30,7 @@ I'm a Computer Engineering student at **Sakarya University**, working across the
 
 | Area | Focus |
 |---|---|
-| **Mobile** | React Native · Expo · Flutter — reusable UI components, RTL support, typed code |
+| **Mobile** | React Native · Expo · Flutter — reusable UI components, RTL support |
 | **Backend** | FastAPI · ASP.NET Core · REST APIs · MCP integration |
 | **Data** | PostgreSQL · Entity Framework Core · staged, testable migrations |
 | **Design** | Figma-to-code workflows, design tokens, responsive and accessible layouts |
